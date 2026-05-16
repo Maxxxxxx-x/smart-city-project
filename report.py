@@ -19,9 +19,9 @@ class Report:
 
     def __str__(self) -> str:
         return (
-            f"Client Id: {self.client_id}"
-            f"Coordinates: {self.coordinate}"
-            f"Description: {self.description}"
+            f"Client Id: {self.client_id}\n"
+            f"Coordinates: {self.coordinate}\n"
+            f"Description: {self.description}\n"
             f"Image Size: {len(self.image)} bytes"
         )
 
